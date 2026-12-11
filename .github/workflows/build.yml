@@ -26,7 +26,8 @@ jobs:
     strategy:
       matrix:
         java: [
-          { 'version': '21', 'opts': '' }
+          { 'version': '21', 'opts': '' },
+          { 'version': '25', 'opts': '' }
         ]
     name: build with jdk ${{matrix.java.version}}
 
@@ -49,7 +50,8 @@ jobs:
     strategy:
       matrix:
         java: [
-          { 'version': '21', 'opts': '' }
+          { 'version': '21', 'opts': '' },
+          { 'version': '25', 'opts': '' }
         ]
     name: build with jdk ${{matrix.java.version}} windows
 
